@@ -16,12 +16,9 @@ pnpm-debug.log*
 .pnp.js
 
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # VSCode settings
-.vscode/
 
 # Build artifacts
 dist/
@@ -40,3 +37,4 @@ coverage/
 # IDEs and editors
 .idea/
 *.sw?
+config.bat
